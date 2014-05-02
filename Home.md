@@ -11,5 +11,28 @@ the [issue tracker](https://github.com/charleslbryant/TestPipe/issues "issue tra
 How To Use TestPipe
 -------------------
 
-For a quick overview of how to get started see [[Getting Started]]. You can view
-more information on using TestPipe in the [[Documentation]].
+TestPipe is new and still has some pain when setting up a new project for 
+testing. As we stabilize the domain and code we expect there to be an easier 
+setup process and better documentation. 
+
+For now, if you want a quick overview of how to get started see [[Getting Started]]. 
+You can view more information on using TestPipe in the [[Documentation]].
+
+Why Another Test Framework
+--------------------------
+
+Well, TestPipe is more guidance than framework. Although, we provide various
+classes and interfaces that look like a test framework, TestPipe actually
+drives other frameworks to get the actual testing done. TestPipe is more of our
+way of producing maintainable test automation suites. We produced abstractions
+as a way of uncoupling testing from the various test frameworks and injected
+our opinion in terms of how to make test maintenance easier. We wanted to make
+it easier to extend and customize the "test framework" without having to rework 
+thousands of tests.
+
+Managing test scripts in a large test suite can be a nightmare and we see 
+TestPipe as a collection concepts that help make tests more maintainable. This 
+is the core goal of this project and the guiding principle in future 
+development. We are OK with complexity in setup as long as writing and 
+maintaining tests is simple.
+

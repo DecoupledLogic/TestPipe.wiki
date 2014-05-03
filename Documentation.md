@@ -1,3 +1,6 @@
 * [[Getting Started]]
 * [[Concepts]]
 * [[Configuration]]
+* [[Contributing]]
+* [[Contributors]]
+* [[Legal Stuff]]

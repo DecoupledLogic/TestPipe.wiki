@@ -10,7 +10,7 @@ Installation
 ------------
 
 To install TestPipe you should first create or identify the projects you want to
-install it on. If you are starting from scratch, you will need 2 class projects. 
+install it on. If you are starting from scratch, you will need to create a class project. If you want to separate tests from application definitions, you should create 2 class projects. 
 One project will be used to hold the definition or model of the pages and 
 controls you are testing. You can name it anything you like, but in this 
 document we will call this project the TestPipe Pages project. The other project 
@@ -19,13 +19,20 @@ the TestPipe Specs project.
 
 ### NuGet Install
 
-The easiest way to get started with TestPipe is to use the NuGet packages. In 
+The easiest way to get started with TestPipe is to use the NuGet packages. 
+
+#### One Project Setup
+
+If you are using just one project, you just need to install the [TestPipe](https://www.nuget.org/packages/TestPipe/) and [TestPipe.Plugins.Selenium](https://www.nuget.org/packages/TestPipe.Plugins.Selenium/) packages. The TestPipe package installs the framework and TestPipe.Plugisn.Selenium installs a browser plug-in that allows you to drive browsers with Selenium WebDriver.
+
+### Two Project Setup
+If you are using 2 projects for specs and pages, there are two separate packages specifically for these projects. In 
 the TestPipe Pages project, you will install the [TestPipe.Pages](https://www.nuget.org/packages/TestPipe.Pages/) package. In the 
-TestPipe Specs project, you will install the [TestPipe.Specs](https://www.nuget.org/packages/TestPipe.Specs/) package.
+TestPipe Specs project, you will install the [TestPipe.Specs](https://www.nuget.org/packages/TestPipe.Specs/) package and the [TestPipe.Plugins.Selenium](https://www.nuget.org/packages/TestPipe.Plugins.Selenium/) package.
 
 ### Manual Install
 
-If you want to go hardcore you can fork the TestPipe repository and build the 
+If you want to go hardcore, you can fork the TestPipe repository and build the 
 solution and manually add the references, app.config settings, and folder 
 structure. I won't go into how this is done.
 

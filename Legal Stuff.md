@@ -3,8 +3,6 @@ Copyright
 
 TestPipe is Copyright 2014 Charles Bryant.
 
-Significant portions of the Snowplow JavaScript Tracker are copyright 2010 Anthon Pang.
-
 License
 -------
 

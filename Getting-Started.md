@@ -46,7 +46,7 @@ do quite a bit of manual configuration to get things wired up properly.
 
 ### App.config
 
-In the TestPipe Pages project, update app.config. Set:
+In the TestPipe Specs project, update app.config. Set:
 
 * **browser.plugins** to the location of the browser plug-ins folder. The plug-ins folder is installed by the NuGet package.
 * **file.basePath** to the location of the Data folder in your TestPipe.Specs 
@@ -54,10 +54,9 @@ In the TestPipe Pages project, update app.config. Set:
 
 ### Test Suite and Feature Configuration
 
-Set the Visual Studio, Copy to Output Directory property for any Test Suite and 
-Feature Configuration files to "Copy if newer". This is something that needs to 
-change. TestPipe should be able to find the file without it being in the output 
-directory.
+Also, in the TestPipe Specs project, set the Visual Studio, Copy to Output Directory property for any Test Suite and Feature Configuration files to "Copy if newer". NuGet installs some quick start configurations in the Data folder. 
+
+File path configuration is something that needs to change. TestPipe should be able to find file without it being in the output directory.
 
 You can get more information about configuration on the [[Configuration]] page.
 

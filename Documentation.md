@@ -1,6 +1,4 @@
-* [[Installation]]
-    * [[Setup Projects]]
-    * [[Advanced Project Setup]]
 * [[Getting Started]]
+* [[Concepts]]
 * [[Configuration]]
 * [[Executing Tests]]

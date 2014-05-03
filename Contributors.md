@@ -1,7 +1,7 @@
 TestPipe Plumbers
 -----------------
 
-The original version of TestPipe was written by [Charles Bryant](https://github.com/charleslbryant). 
+The original version of TestPipe was written by [Charles Bryant](https://github.com/charleslbryant), Blog: [http://decoupledlogic.wordpress.com/](http://decoupledlogic.wordpress.com/). 
 
 TestPipe includes contribution from:
 

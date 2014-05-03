@@ -1,3 +1,3 @@
 Visit our contributor blogs:
 
-http://decoupledlogic.wordpress.com/
+[decoupledlogic.wordpress.com](http://decoupledlogic.wordpress.com/)

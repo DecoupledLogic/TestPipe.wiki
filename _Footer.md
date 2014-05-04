@@ -1,1 +1,1 @@
-[[Home]] | [[Getting Started]] | [[Documentation]] | Copyright © 2014 Charles Bryant
+[[Home]] | [[Getting Started]] | [[Documentation]] | [[Contribute]] | Copyright © 2014 Charles Bryant

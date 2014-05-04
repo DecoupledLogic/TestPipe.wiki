@@ -1,3 +1,5 @@
+![TestPipe Logo](https://github.com/charleslbryant/TestPipe/blob/master/creative/logo/logo.png?raw=true)
+
 Welcome to the TestPipe wiki!
 -----------------------------
 
@@ -20,6 +22,8 @@ You can view more information on using TestPipe in the [[Documentation]].
 
 Why Another Test Framework
 --------------------------
+
+First and foremost, we wanted to give some love to the .NET community and the developer/tester community at large. They have been good to us over the years and we wanted to give back. This was the best place to re-inject some of the things we learned on the free and open internet. 
 
 Well, TestPipe is more guidance than framework. Although, we provide various
 classes and interfaces that look like a test framework, TestPipe actually

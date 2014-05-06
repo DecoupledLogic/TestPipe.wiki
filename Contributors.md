@@ -1,12 +1,9 @@
 TestPipe Plumbers
 -----------------
 
-The original version of TestPipe was written by [Charles Bryant](https://github.com/charleslbryant), Blog: [http://decoupledlogic.wordpress.com/](http://decoupledlogic.wordpress.com/). 
+[Charles Bryant](https://github.com/charleslbryant) - original version of TestPipe, Blog: [http://decoupledlogic.wordpress.com/](http://decoupledlogic.wordpress.com/). 
 
-TestPipe includes contribution from:
-------------------------------------
-
-[Ryan White](https://github.com/RyanNWhite) - parts of the TestSession and TestRunner systems.
+[Ryan White](https://github.com/RyanNWhite) - parts of the TestSession, TestRunner, and Grid Control.
 
 Many people from StackOverflow, CodeProject, Google, and Bing searches.
 

@@ -3,7 +3,7 @@
 TestPipe does not currently have a GUI or test recorder (I think recorders are evil {rant}). To use it you have to know at least basic C# and OOP principles.
 
 There is a demo project in the source code repository on GitHub, 
-[https://github.com/charleslbryant/TestPipe/tree/master/source/demo](https://github.com/charleslbryant/TestPipe/tree/master/source/demo). This can be
+[https://github.com/TestPipe/TestPipe/tree/master/source/demo](https://github.com/TestPipe/TestPipe/tree/master/source/demo). This can be
 used as a template to quickly get you running tests with TestPipe.
 
 Installation
@@ -18,7 +18,7 @@ The easiest way to get started with TestPipe is to use the NuGet packages. Creat
 If you want to go hardcore, you can fork the TestPipe repository, build the 
 solution, export the DLLs to your test project, manually add the references, app.config settings, and folder structure...and more. I won't go into how this is done.
 
-There is a [Demo project](https://github.com/charleslbryant/TestPipe/tree/master/source/demo) in the source code that gives an example of how to setup a TestPipe testing environment.
+There is a [Demo project](https://github.com/TestPipe/TestPipe/tree/master/source/demo) in the source code that gives an example of how to setup a TestPipe testing environment.
 
 Configuration
 -------------
@@ -47,7 +47,7 @@ Writing Tests
 
 If you are familiar with SpecFlow, writing tests is pretty much no different
 than writing SpecFlow Feature and Step files. Until I get something better 
-written you can view the [SpecFlow documentation](http://www.specflow.org/documentation/) or check out the [Demo project](https://github.com/charleslbryant/TestPipe/tree/master/source/demo).
+written you can view the [SpecFlow documentation](http://www.specflow.org/documentation/) or check out the [Demo project](https://github.com/TestPipe/TestPipe/tree/master/source/demo).
 
 Running Tests
 -------------
@@ -60,4 +60,4 @@ Troubleshooting
 
 If you have problems running tests, try running it in the debugger, with no 
 breakpoints, as you may get more information about the issue you are having. If
-that doesn't work, please [submit a ticket](https://github.com/charleslbryant/TestPipe/issues).
+that doesn't work, please [submit a ticket](https://github.com/TestPipe/TestPipe/issues).

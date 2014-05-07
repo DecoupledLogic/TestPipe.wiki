@@ -1,12 +1,12 @@
 Contributing Source Code
 ------------------------
 
-Contributing is easy, just fork the [TestPipe repository](https://github.com/charleslbryant/TestPipe), code, and submit a [pull request](https://help.github.com/articles/using-pull-requests).
+Contributing is easy, just fork the [TestPipe repository](https://github.com/TestPipe/TestPipe), code, and submit a [pull request](https://help.github.com/articles/using-pull-requests).
 
 Contributing Documentation
 --------------------------
 
-If you find mistakes in the documentation or need more explanation, please let us know or fix it and let us know. Did you know you can [fork GitHub wiki's](https://github.com/charleslbryant/TestPipe.wiki.git) too ;)
+If you find mistakes in the documentation or need more explanation, please let us know or fix it and let us know. Did you know you can [fork GitHub wiki's](https://github.com/TestPipe/TestPipe.wiki.git) too ;)
 
 
 Code Analysis

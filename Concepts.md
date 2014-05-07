@@ -34,6 +34,6 @@ To keep tests clean and maintainable, we advocate using the [Page Object Model](
 TestPipe in Action
 ------------------
 
-If you want to experience it for yourself, you can view some test source code in the [Demo project](https://github.com/charleslbryant/TestPipe/tree/master/source/demo) provided in the repository. If you want to take it for a spin, you can follow the [[Getting Started]] and create a class project and install the [TestPipe](https://www.nuget.org/packages/TestPipe/) NuGet package, modify a few config settings and go.
+If you want to experience it for yourself, you can view some test source code in the [Demo project](https://github.com/TestPipe/TestPipe/tree/master/source/demo) provided in the repository. If you want to take it for a spin, you can follow the [[Getting Started]] and create a class project and install the [TestPipe](https://www.nuget.org/packages/TestPipe/) NuGet package, modify a few config settings and go.
 
 If you want to become a TestPipe Plumber, we are looking for contributors just like you and plumbers licenses are free. So, get involved, [Contribute](Contributing).

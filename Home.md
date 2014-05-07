@@ -8,7 +8,7 @@ If you find TestPipe or the idea behind it useful, please consider contributing
 to the source code or documentation (see [[Contributing]] for more information).
 
 If you find bugs or are having issues with TestPipe, please submit a ticket on
-the [issue tracker](https://github.com/charleslbryant/TestPipe/issues "issue tracker").
+the [issue tracker](https://github.com/TestPipe/TestPipe/issues "issue tracker").
 
 How To Use TestPipe
 -------------------

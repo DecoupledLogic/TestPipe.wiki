@@ -97,14 +97,13 @@ Coming soon, but not necessary for basic tests.
 
 ```{
 	"Id": "1",
-	"Path": "Login_feature.json",
 	"Title": "Login",
 	"Scenarios": [
 		{
 			"Id": "1",
 			"Data": {
-				"Username":"inhouseobviouslyfakeinc",
-				"Password":"Abcd1234"
+				"Username":"someuser",
+				"Password":"Gr33n@pp1e"
 			}
 		}
 	]

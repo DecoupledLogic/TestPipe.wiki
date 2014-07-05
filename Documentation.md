@@ -2,6 +2,8 @@
 * [[Getting Started]]
 * [[Concepts]]
 * [[Configuration]]
+* [[Cache]]
+* [[Versioning]]
 * [[Contributing]]
 * [[Contributors]]
 * [[Legal Stuff]]

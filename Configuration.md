@@ -29,7 +29,7 @@ determined by the file.testSuite configuration key in the app.config.
 | ---------------------------- | ------------ | ------------------------------ |
 | ApplicationKey               | Application ID (Guid) | This value is not currently used, but will be used to uniquely identify various applications in test reporting.
 | BaseURL                      | URL of application | This is the root URL for the application. |
-| Browser                      | "all" or specific tags | This indicates what features to run. If all, all features will be ran. If you include specific tags, only the features that have the specified tag will be ran. |
+| Browser                      | browser name | IE, Chrome, FireFox, Safari, Headless, Remote. |
 | DbConnection                 | database connection string | This is only used if database connectivity is necessary in your tests. There can be more than one connection string var and each should have a unique name. |
 | Environment                  | name of environment being tested | In a multi-environment scenario (e.g dev, qa, staging, prod) you can have multiple config files or config transforms that will inform TestPipe of the environment context. This will also be used to identify environment tested in reports. |
 | LoginURL                     | virtual path to login page | This is used to tell TestPipe where it can log in to the application. |

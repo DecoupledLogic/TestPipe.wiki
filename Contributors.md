@@ -1,9 +1,11 @@
 TestPipe Plumbers
 -----------------
 
-[Charles Bryant](https://github.com/charleslbryant) - original version of TestPipe, Blog: [http://decoupledlogic.wordpress.com/](http://decoupledlogic.wordpress.com/). 
+[Charles Bryant](https://github.com/charleslbryant) - original version of TestPipe and core contributor, Blog: [http://decoupledlogic.wordpress.com/](http://decoupledlogic.wordpress.com/). 
 
 [Ryan White](https://github.com/RyanNWhite) - parts of the TestSession, TestRunner, and Grid Control.
+
+[Darshit Dave](https://github.com/ddave09) - core contributor and [Tarsvin Parallel .Net Test Runner](https://github.com/ddave09/Tarsvin) integration.
 
 Many people from StackOverflow, CodeProject, Google, and Bing searches.
 
